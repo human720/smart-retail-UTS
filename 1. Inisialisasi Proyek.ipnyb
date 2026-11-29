@@ -1,0 +1,75 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMCg0ZEkOBKF51eyAbVGhNL",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/human720/smart-retail-UTS/blob/main/1.%20Inisialisasi%20Proyek.ipnyb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "3KtWdeh2nsA5",
+        "outputId": "fe7ac34e-c18a-4817-82c9-af292f6212f6"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "================================\n",
+            "       SMART RETAIL\n",
+            "       TOKO MAJU JAYA\n",
+            "================================\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"================================\")\n",
+        "print(\"       SMART RETAIL\")\n",
+        "print(\"       TOKO MAJU JAYA\")\n",
+        "print(\"================================\")\n",
+        "\n",
+        "# DATA AWAL PRODUK\n",
+        "id_produk = [1, 2, 3, 4]\n",
+        "nama_produk = [\"Beras 5 Kg\", \"Gula 1 Kg\",\n",
+        "               \"Minyak Goreng\", \"Mie Instan\"]\n",
+        "harga_modal = [65000, 15000, 19000, 2500]\n",
+        "harga_jual = [75000, 18000, 22000, 3500]\n",
+        "stok = [20, 30, 25, 100]\n",
+        "\n",
+        "# DATA TRANSAKSI\n",
+        "nomor_transaksi = 0\n",
+        "total_pendapatan = 0\n",
+        "jumlah_transaksi = 0\n",
+        "riwayat = []\n",
+        "total_terjual = [0, 0, 0, 0]"
+      ]
+    }
+  ]
+}
