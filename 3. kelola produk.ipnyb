@@ -1,0 +1,54 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPDTduN7J02PT8e8EeJcEQ8",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/human720/smart-retail-UTS/blob/main/3.%20kelola%20produk.ipnyb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "D-QA32BMvsJr"
+      },
+      "outputs": [],
+      "source": [
+        "if menu == 1:\n",
+        "    print(\"\\n--- TAMBAH PRODUK ---\")\n",
+        "    nama = input(\"Nama produk: \")\n",
+        "    modal = int(input(\"Harga modal: \"))\n",
+        "    jual = int(input(\"Harga jual: \"))\n",
+        "    jumlah = int(input(\"Stok awal: \"))\n",
+        "\n",
+        "    if modal > 0 and jual > 0 and jumlah >= 0:\n",
+        "        id_produk.append(id_produk[-1] + 1)\n",
+        "        nama_produk.append(nama)\n",
+        "        harga_modal.append(modal)\n",
+        "        harga_jual.append(jual)\n",
+        "        stok.append(jumlah)\n",
+        "        total_terjual.append(0)"
+      ]
+    }
+  ]
+}
